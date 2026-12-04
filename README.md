@@ -19,6 +19,7 @@
 <h2 align="center">👨‍💻 Current Focus</h2>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white" />
   <img src="https://img.shields.io/badge/COBOL-00599C?logo=ibm&logoColor=white" />
   <img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black" />
@@ -48,6 +49,7 @@
   <img src="https://img.shields.io/badge/.NET%20Core-512BD4?&logoColor=white" />
   <img src="https://img.shields.io/badge/Next.js-black?logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Unity-100000?logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" />
   <img src="https://img.shields.io/badge/MSSQL-CC2927?logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" />
 </p>
